@@ -140,5 +140,12 @@ I'm currently building my programming foundations while exploring the exciting w
 <div align="center">
 
 **Open to learning, collaboration and new opportunities! 💜**
+---
+
+## 🌌 MY 3D CONTRIBUTION UNIVERSE
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
 
 </div>
