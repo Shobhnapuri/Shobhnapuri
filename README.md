@@ -1,36 +1,17 @@
 <div align="center">
 
-<img src="./hero-banner.png" width="100%" alt="Shobhna Puri - Computer Science Engineer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:081321,45:102D48,100:087EAD&text=SHOBHNA%20PURI&fontSize=58&fontColor=E0F7FF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20ENGINEER&descSize=19&descColor=67E8F9&descAlignY=57&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=750&lines=Computer+Science+Engineer;Learning+%7C+Building+%7C+Innovating;Turning+Ideas+Into+Code;Welcome+To+My+Digital+Space" />
 
 <br/>
-
-# `SHOBHNA PURI`
-
-### ⚡ COMPUTER SCIENCE ENGINEER
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=750&height=50&lines=Building+Ideas+Into+Code.;Learning.+Experimenting.+Innovating.;Exploring+the+World+of+Technology.;One+Project+At+A+Time." />
-
-<br/>
-
-**Curiosity is my starting point. Code is my canvas. Innovation is my direction.**
-
-I'm a Computer Science Engineering student passionate about programming, problem-solving and exploring the possibilities of technology.
-
-I believe in learning by building, improving through experimentation and turning ideas into meaningful projects.
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-082F49?style=for-the-badge&logo=github&logoColor=67E8F9"/>
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20EVOLVING-082F49?style=for-the-badge&logo=rocket&logoColor=67E8F9"/>
-
-<br/><br/>
-
-<a href="https://github.com/Shobhnapuri">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-0B1F33?style=for-the-badge&logo=github&logoColor=67E8F9"/>
-</a>
 
 <a href="https://www.linkedin.com/in/shobhna-puri-83149a384/">
-<img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-0B1F33?style=for-the-badge&logo=linkedin&logoColor=67E8F9"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B1F33?style=for-the-badge&logo=linkedin&logoColor=67E8F9"/>
+</a>
+
+<a href="https://github.com/Shobhnapuri">
+<img src="https://img.shields.io/badge/GITHUB-PORTFOLIO-0B1F33?style=for-the-badge&logo=github&logoColor=67E8F9"/>
 </a>
 
 </div>
